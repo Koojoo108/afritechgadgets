@@ -1,0 +1,367 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>AfriTech Gadgets — Premium Gadgets for African Millennials</title>
+  <meta name="description" content="Shop affordable, premium gadgets curated for African millennials. Headphones, smartwatches, speakers, and more." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="/style.css" />
+  <link rel="icon" type="image/png" href="/Images/AFRITECH%20LOGO.png" />
+  <script src="https://js.paystack.co/v1/inline.js"></script>
+</head>
+<body>
+  <!-- HEADER -->
+  <header class="site-header">
+    <div class="container nav">
+      <a href="#home" class="logo">
+        <img src="/Images/logo.png" alt="AfriTech Gadgets Logo" class="logo-img" />
+      </a>
+      <nav class="nav-links" id="navLinks">
+        <a href="#home">Home</a>
+        <a href="#about">About</a>
+        <a href="#shop">Shop</a>
+        <a href="#contact">Contact</a>
+      </nav>
+      <div class="nav-actions">
+        <button class="cart-btn" id="cartBtn" aria-label="Open cart">
+          🛒 Cart
+          <span class="cart-count" id="cartCount">0</span>
+        </button>
+        <button class="menu-toggle" id="menuToggle" aria-label="Menu">☰</button>
+      </div>
+    </div>
+  </header>
+
+  <!-- INTRO / HERO -->
+  <section class="hero" id="home">
+    <div class="container hero-grid">
+      <div class="hero-copy">
+        <span class="eyebrow">🌍 Made for Africa's next generation</span>
+        <h1>Premium gadgets, <span class="grad-text">priced for the culture.</span></h1>
+        <p>From Lagos to Nairobi — discover the latest tech that fits your lifestyle and your budget. Free continental delivery on orders over ¢50,000.</p>
+        <div class="hero-actions">
+          <a href="#shop" class="btn btn-primary">Shop Now →</a>
+          <a href="#about" class="btn btn-ghost">Learn More</a>
+        </div>
+        <div class="hero-stats">
+          <div><strong>50K+</strong><span>Happy customers</span></div>
+          <div><strong>120+</strong><span>Top brands</span></div>
+          <div><strong>4.9★</strong><span>Avg. rating</span></div>
+        </div>
+      </div>
+      <div class="hero-visual">
+        <div class="blob"></div>
+        <img src="/Images/heroImage.png" alt="Featured Gadget" class="hero-main-img" />
+        <div class="hero-card hero-card-1">🎧<span>Sound</span></div>
+        <div class="hero-card hero-card-2">⌚<span>Smart</span></div>
+        <div class="hero-card hero-card-3">📱<span>Mobile</span></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ABOUT -->
+  <section class="about" id="about">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">About Us</span>
+        <h2>Tech that speaks <span class="grad-text">your language.</span></h2>
+        <p>AfriTech Gadgets is built by African millennials for African millennials. We curate affordable, quality gadgets and deliver them across the continent — no inflated prices, no fakes, just the real deal.</p>
+      </div>
+      <div class="about-grid">
+        <div class="feature-card">
+          <div class="feature-icon">
+            <img src="/Images/DELIVERY%20LOGO.png" alt="Fast Delivery" class="feature-img" />
+          </div>
+          <h3>Fast Delivery</h3>
+          <p>Get your gadgets in 2-5 business days across major African cities.</p>
+        </div>
+        <div class="feature-card">
+          <div class="feature-icon">💰</div>
+          <h3>Fair Pricing</h3>
+          <p>Direct partnerships with brands mean unbeatable prices, every day.</p>
+        </div>
+        <div class="feature-card">
+          <div class="feature-icon">🛡️</div>
+          <h3>1-Year Warranty</h3>
+          <p>Every product is 100% authentic and covered by our guarantee.</p>
+        </div>
+        <div class="feature-card">
+          <div class="feature-icon">💬</div>
+          <h3>24/7 Support</h3>
+          <p>Real humans, ready to help — via WhatsApp, email, or call.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SHOP / PRODUCTS -->
+  <section class="shop" id="shop">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">Our Collection</span>
+        <h2>Featured <span class="grad-text">Gadgets</span></h2>
+        <p>Hand-picked, future-ready tech to power your everyday hustle.</p>
+      </div>
+      <div class="products-grid" id="productsGrid"></div>
+    </div>
+  </section>
+
+  <!-- ABOUT US SECTION -->
+  <section class="company-section" id="about-us">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">About Us</span>
+        <h2>AfriTech Gadgets is where bold innovation meets everyday life.</h2>
+        <p>We bring premium, locally inspired technology to Africa’s ambitious millennials with smart service, honest pricing, and design that feels modern and familiar.</p>
+      </div>
+      <div class="company-grid">
+        <article class="company-card">
+          <span class="card-badge">1</span>
+          <h3>We understand your rhythm.</h3>
+          <p>From city streets to remote offices, our collection is built for the way you work, connect, and celebrate in Africa.</p>
+        </article>
+        <article class="company-card">
+          <span class="card-badge">2</span>
+          <h3>Quality you can trust.</h3>
+          <p>Every product is vetted for reliability, style, and long-lasting performance, so your gadget keeps pace with daily life.</p>
+        </article>
+        <article class="company-card">
+          <span class="card-badge">3</span>
+          <h3>Community first.</h3>
+          <p>We serve creators, hustlers, and families across the continent with local support, fast delivery, and a voice for African tech.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- BLOG SECTION -->
+  <section class="blog-section" id="blog">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">Blog</span>
+        <h2>Fresh AfriTech stories for the modern maker.</h2>
+        <p>Discover tips, trends, and tech inspiration written for Africa’s fast-moving digital community.</p>
+      </div>
+      <div class="blog-grid">
+        <article class="blog-card">
+          <h3>How smart devices are shaping African cities</h3>
+          <p>See how connected gadgets are changing work, safety, and everyday life from Lagos to Nairobi.</p>
+          <button id="blogBtn1" class="btn btn-ghost">Read More</button>
+        </article>
+        <article class="blog-card">
+          <h3>5 gadget trends every African creator should know</h3>
+          <p>From audio gear to portable power, these are the tech essentials for the next generation.</p>
+          <button id="blogBtn2" class="btn btn-ghost">Read More</button>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="footer" id="contact">
+    <div class="container footer-grid">
+      <div>
+        <div class="logo footer-logo">
+          <img src="/Images/logo.png" alt="AfriTech Gadgets Logo" class="logo-img" />
+        </div>
+        <p>Premium gadgets for the next generation of African innovators.</p>
+      </div>
+      <div>
+        <h4>Shop</h4>
+        <a href="#shop">Headphones</a>
+        <a href="#shop">Smart Watches</a>
+        <a href="#shop">Smartphones</a>
+        <a href="#shop">Accessories</a>
+      </div>
+      <div>
+        <h4>Company</h4>
+        <a href="#about-us">About Us</a>
+        <a href="#careers" id="careersLink">Careers</a>
+        <a href="#press" id="pressLink">Press</a>
+        <a href="#blog">Blog</a>
+      </div>
+      <div>
+        <h4>Contact</h4>
+        <a href="mailto:nyarkojosephnsonamoah018@gmail.com">nyarkojosephnsonamoah018@gmail.com</a>
+        <a href="tel:+233554411907">+233 55 441 1907</a>
+        <p>Lagos · Nairobi · Accra · Cape Town</p>
+      </div>
+    </div>
+    <div class="footer-bottom container">
+      <p>© 2026 AfriTech Gadgets. Built with 🧡 in Africa.</p>
+    </div>
+  </footer>
+
+  <!-- BLOG MODAL -->
+  <div class="modal-overlay" id="blogModal" aria-hidden="true">
+    <div class="modal blog-modal" role="dialog" aria-modal="true">
+      <header class="modal-header">
+        <h3 id="blogModalTitle">Tech Stories</h3>
+        <button class="modal-close" id="closeBlogTop" aria-label="Close">×</button>
+      </header>
+      <div class="modal-body">
+        <div id="blogContent">
+          <div class="loading-state">
+            <p>Fetching real-time tech updates...</p>
+          </div>
+        </div>
+      </div>
+      <footer class="modal-actions">
+        <button class="btn btn-ghost" id="closeBlog">Close</button>
+      </footer>
+    </div>
+  </div>
+
+  <!-- CART MODAL -->
+  <div class="modal-overlay" id="cartModal" aria-hidden="true">
+    <div class="modal cart-modal" role="dialog" aria-modal="true">
+      <header class="modal-header">
+        <h3>Your Cart</h3>
+        <button class="modal-close" id="closeCart" aria-label="Close">×</button>
+      </header>
+
+      <div class="modal-body">
+        <!-- A. Cart items -->
+        <section class="cart-items" id="cartItems"></section>
+
+        <!-- B. User details -->
+        <section class="cart-form">
+          <h4>Your Details</h4>
+          <form id="checkoutForm" novalidate>
+            <div class="form-row">
+              <label for="fullName">Full Name</label>
+              <input type="text" id="fullName" name="fullName" placeholder="Ada Lovelace" />
+              <small class="error" id="err-fullName"></small>
+            </div>
+            <div class="form-row">
+              <label for="email">Email Address</label>
+              <input type="email" id="email" name="email" placeholder="ada@example.com" />
+              <small class="error" id="err-email"></small>
+            </div>
+            <div class="form-row">
+              <label for="phone">Phone Number</label>
+              <input type="tel" id="phone" name="phone" placeholder="+234 800 000 0000" />
+              <small class="error" id="err-phone"></small>
+            </div>
+          </form>
+        </section>
+
+        <!-- C. Total -->
+        <section class="cart-total">
+          <div>
+            <span>Subtotal</span>
+            <strong id="cartSubtotal">¢0</strong>
+          </div>
+          <div class="grand">
+            <span>Total</span>
+            <strong id="cartTotal">¢0</strong>
+          </div>
+        </section>
+      </div>
+
+      <!-- D. Actions -->
+      <footer class="modal-actions">
+        <button class="btn btn-ghost" id="continueShopping">Continue Shopping</button>
+        <button class="btn btn-primary" id="checkoutBtn">Checkout →</button>
+      </footer>
+    </div>
+  </div>
+
+  <!-- SUMMARY MODAL -->
+  <div class="modal-overlay" id="summaryModal" aria-hidden="true">
+    <div class="modal summary-modal" role="dialog" aria-modal="true">
+      <div class="summary-check">✓</div>
+      <h3>Payment Successful!</h3>
+      <p id="summaryGreeting">Thank you for your purchase.</p>
+      <div class="summary-list" id="summaryList"></div>
+      <div class="summary-total">
+        <span>Total Paid</span>
+        <strong id="summaryTotal">¢0</strong>
+      </div>
+      <button class="btn btn-primary btn-block" id="summaryOk">OK</button>
+    </div>
+  </div>
+
+  <!-- CAREERS MODAL -->
+  <div class="modal-overlay" id="careersModal" aria-hidden="true">
+    <div class="modal careers-modal" role="dialog" aria-modal="true">
+      <header class="modal-header">
+        <h3>Careers at AfriTech</h3>
+        <button class="modal-close" id="closeCareersTop" aria-label="Close">×</button>
+      </header>
+      <div class="modal-body">
+        <p>Join our team and help build the fastest-growing gadget brand for Africa’s next generation.</p>
+        <div class="job-list">
+          <article class="job-card">
+            <h4>Product Experience Lead</h4>
+            <p>Design memorable shopping journeys and customer-first features for our mobile-first audience.</p>
+            <span>Location: Accra · Full-time</span>
+          </article>
+          <article class="job-card">
+            <h4>Operations Coordinator</h4>
+            <p>Keep inventory, logistics, and deliveries running smoothly across our network.</p>
+            <span>Location: Lagos · Full-time</span>
+          </article>
+        </div>
+      </div>
+      <footer class="modal-actions">
+        <button class="btn btn-primary" id="closeCareers">Close</button>
+      </footer>
+    </div>
+  </div>
+
+  <!-- PRESS MODAL -->
+  <div class="modal-overlay" id="pressModal" aria-hidden="true">
+    <div class="modal press-modal" role="dialog" aria-modal="true">
+      <header class="modal-header">
+        <h3>AfriTech Media Statement</h3>
+        <button class="modal-close" id="closePressTop" aria-label="Close">×</button>
+      </header>
+      <div class="modal-body">
+        <p>AfriTech Gadgets is proud to empower African consumers with premium technology designed for local markets. We champion authentic products, seamless service, and a digital-first experience that celebrates Africa’s creativity and entrepreneurial spirit.</p>
+        <p>As we grow, our mission remains the same: make high-quality tech accessible, affordable, and relevant across the continent.</p>
+      </div>
+      <footer class="modal-actions">
+        <button class="btn btn-primary" id="closePress">Close</button>
+      </footer>
+    </div>
+  </div>
+
+  <!-- AFRITECH AI LIVE CHAT ASSISTANT -->
+  <div class="ai-chat-widget" aria-live="polite">
+    <button id="aiChatFab" class="ai-chat-fab" aria-label="Open AfriTech AI Advisor">
+      <span class="ai-chat-icon">🤖</span>
+      <span class="ai-chat-fab-label">AfriTech AI</span>
+    </button>
+
+    <section class="ai-chat-panel" id="aiChatPanel" aria-label="AfriTech AI Advisor chat panel" aria-hidden="true">
+      <header class="ai-chat-header">
+        <div>
+          <p class="ai-chat-name">AfriTech AI Advisor</p>
+          <p class="ai-chat-subtitle">Ask about shipping, audio gear, solar power, or creator tech.</p>
+        </div>
+        <button class="ai-chat-close" id="aiCloseBtn" aria-label="Close assistant">×</button>
+      </header>
+
+      <div class="ai-chat-body">
+        <div class="ai-chat-messages" id="aiChatMessages"></div>
+        <div class="ai-quick-suggestions" id="aiChatSuggestions">
+          <button type="button" class="ai-chip">Shipping info</button>
+          <button type="button" class="ai-chip">Audio setup help</button>
+          <button type="button" class="ai-chip">Solar/Power options</button>
+        </div>
+      </div>
+
+      <form class="ai-chat-input-bar" id="aiChatForm">
+        <input type="text" id="aiChatInput" placeholder="Start typing your question..." autocomplete="off" aria-label="Chat input" />
+        <button type="submit" class="btn btn-primary">Send</button>
+      </form>
+    </section>
+  </div>
+
+  <script src="/script.js"></script>
+</body>
+</html>
